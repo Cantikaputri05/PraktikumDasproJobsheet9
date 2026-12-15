@@ -13,16 +13,10 @@ The following are the objectives of this practical session:
 1. Students are able to understand the concept of one-dimensional arrays and how to declare, initialize, and access their elements in Java.
 2. Students are able to write programs that use one-dimensional arrays to store and process data, including the use of `for` and `foreach` loops.
 3. Students are able to apply arithmetic operations to array elements, such as calculating the total, average, highest value, and lowest value.
-4. Students are able to apply simple searching and sorting algorithms to one-dimensional arrays.
-5. Students are able to apply one-dimensional arrays to solve case studies relevant to campus life and everyday situations.
 
-## 2: PERCOBAAN 1 – DECLARING, INITIALIZING, FILLING, AND DISPLAYING ARRAY ELEMENTS
+## 3: PERCOBAAN 1 – DECLARING, INITIALIZING, FILLING, AND DISPLAYING ARRAY ELEMENTS
 
 **File:** `NumberArray05.java`
-
-### Langkah Kerja
-
-(tulis langkah yang kamu lakukan)
 
 ### Kode Program
 
