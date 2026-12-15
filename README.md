@@ -1,4 +1,3 @@
-<img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/48432b63-7740-4f23-bf10-2bad40e554ba" />
 # JOBSHEET 9 – ONE-DIMENSIONAL ARRAYS (ARRAY 1 DIMENSI)
 
 ## Identitas Mahasiswa:
@@ -54,7 +53,7 @@ public class NumberArray05 {
 
 1. **If the elements of the `numbers` array are changed to 5.0, 12867, 7.5, 2000000, what happens? Why?**
 
-   Jawaban:<img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/b4da10d1-54a6-4e8b-9db8-c413862561e6" />
+   Jawaban: <img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/b4da10d1-54a6-4e8b-9db8-c413862561e6" />
 
 The program fails to compile and shows the error `Unresolved compilation problems: Type mismatch: cannot convert from double to int`. The error appears twice because two of the values, `5.0` and `7.5`, are of type `double` (decimal numbers), while the `numbers` array is declared as `int[]`, which can only store whole numbers.
 
@@ -90,7 +89,8 @@ which is 4. The output is the same as the original program.
 
    Jawaban: Meaning of the statement: `System.out.println("numbers[" + i + "] = " + numbers[i] + ", doubled = " + (numbers[i] * 2));` displays the index, the value of the element at that index, and the value of that element multiplied by 2. The expression `(numbers[i] * 2)` is placed in parentheses so that it is calculated first as a multiplication, and then the result is concatenated with the rest of the text. The loop repeats this for every element of the array.
 
-   <img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/dd1e8661-3479-4838-a5ea-bf6e7c1417f8" />
+   <img width="669" height="263" alt="Screenshot 2026-12-14 195228" src="https://github.com/user-attachments/assets/6cc36f0f-592c-40a9-acf6-e93a8337f650" />
+
 
 4. **Output if the loop condition is changed to `i <= 4`. Why?**
 
