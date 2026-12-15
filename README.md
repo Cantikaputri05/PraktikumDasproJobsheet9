@@ -1,3 +1,4 @@
+<img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/48432b63-7740-4f23-bf10-2bad40e554ba" />
 # JOBSHEET 9 – ONE-DIMENSIONAL ARRAYS (ARRAY 1 DIMENSI)
 
 ## Identitas Mahasiswa:
@@ -53,29 +54,64 @@ public class NumberArray05 {
 
 1. **If the elements of the `numbers` array are changed to 5.0, 12867, 7.5, 2000000, what happens? Why?**
 
-   Jawaban:
+   Jawaban:<img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/b4da10d1-54a6-4e8b-9db8-c413862561e6" />
+
+The program fails to compile and shows the error `Unresolved compilation problems: Type mismatch: cannot convert from double to int`. The error appears twice because two of the values, `5.0` and `7.5`, are of type `double` (decimal numbers), while the `numbers` array is declared as `int[]`, which can only store whole numbers.
+
+Java does not automatically convert a `double` to an `int`, because the decimal part would be lost. 
+The values `12867` and `2000000` are whole numbers, so they do not cause an error.
+To fix it, the array type must be changed to `double[]`.
+
 
 2. **Initialize the array elements at the same time the array is declared.**
 
    Jawaban + kode:
+import java.util.Arrays;
+
+public class NumberArray05 {
+    public static void main(String[] args) {
+        int[] numbers = {5, 13, -7, 17};
+
+        for (int i = 0; i < numbers.length; i++) {
+            System.out.println("numbers[" + i + "] = " + numbers[i]);
+        }
+
+        for (int number : numbers) {
+            System.out.println(number);
+        }
+
+        System.out.println(Arrays.toString(numbers));
+    }
+}
+The array size automatically matches the number of values inside the curly braces, 
+which is 4. The output is the same as the original program.
 
 3. **Output and meaning of `numbers[i] + ", doubled = " + (numbers[i] * 2)`.**
 
-   Jawaban:
+   Jawaban: Meaning of the statement: `System.out.println("numbers[" + i + "] = " + numbers[i] + ", doubled = " + (numbers[i] * 2));` displays the index, the value of the element at that index, and the value of that element multiplied by 2. The expression `(numbers[i] * 2)` is placed in parentheses so that it is calculated first as a multiplication, and then the result is concatenated with the rest of the text. The loop repeats this for every element of the array.
+
+   <img width="308" height="242" alt="Screenshot 2026-12-14 193435" src="https://github.com/user-attachments/assets/dd1e8661-3479-4838-a5ea-bf6e7c1417f8" />
 
 4. **Output if the loop condition is changed to `i <= 4`. Why?**
 
-   Jawaban:
+   Jawaban: <img width="629" height="181" alt="Screenshot 2026-12-14 195354" src="https://github.com/user-attachments/assets/baae8e83-e6ce-479a-86c1-1037d0c09159" />
+
+This happens because the array has 4 elements, so the valid indexes are only 0 to 3. With the condition `i <= 4`, the loop still runs when `i = 4` and tries to access `numbers[4]`, which does not exist. This is a *runtime error*: the program compiles successfully, but it terminates while running.
 
 5. **Difference between `for`, `foreach`, and `Arrays.toString()`. When to use each?**
 
-   Jawaban:
+Jawaban: 
+| Technique | Characteristics | Use when |
+|-----------|-----------------|----------|
+| `for` loop | Has an index `i`, so it can read and modify elements, and compare an element with another element | You need the index, need to modify the array contents, or need to compare elements with each other |
+| `foreach` loop | More concise, but it does not provide the index and cannot be used to modify the array contents | You only need to read or display every element |
+| `Arrays.toString()` | Displays the entire array on one line in the format `[a, b, c]` without writing a loop | You want to quickly check the contents of an array |
 
-## 3: PERCOBAAN 2 – SIAKAD CASE STUDY: STUDENT SCORES AND PASS/FAIL STATUS
+For example, in this program the `for` loop prints each element together with its index (`numbers[0] = 5`), the `foreach` loop prints only the values (one per line), and `Arrays.toString()` prints the whole array at once as `[5, 13, -7, 17]`.
+
+## 3.2 : PERCOBAAN 2 – SIAKAD CASE STUDY: STUDENT SCORES AND PASS/FAIL STATUS
 
 **File:** `ScoreArray05.java`
-
-### Langkah Kerja
 
 ### Kode Program
 
